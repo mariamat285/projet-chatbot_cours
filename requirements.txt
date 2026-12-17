@@ -1,0 +1,6 @@
+fastapi[standard]
+faiss-cpu
+pypdf
+numpy
+httpx
+pytest
